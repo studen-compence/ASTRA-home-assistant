@@ -1,0 +1,576 @@
+[
+  {
+    "type": "power",
+    "label": "Main Battery to BMS",
+    "source": "li_ion_battery_pack",
+    "target": "battery_management_system",
+    "current": "20A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "BMS Out to 24V->12V Converter",
+    "source": "battery_management_system",
+    "target": "dcdc_converter_24v_to_12v",
+    "current": "10A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "Charging Receiver to BMS",
+    "source": "wireless_charging_receiver",
+    "target": "battery_management_system",
+    "current": "5A",
+    "voltage": "24V"
+  },
+  {
+    "type": "power",
+    "label": "12V to Motor Driver",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "motor_driver_module",
+    "current": "8A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "12V to 5V High Current",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "dcdc_converter_12v_to_5v_high_current",
+    "current": "5A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "12V to 5V Low Current",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "dcdc_converter_12v_to_5v_low_current",
+    "current": "2A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "SBC Power",
+    "source": "dcdc_converter_12v_to_5v_high_current",
+    "target": "main_sbc",
+    "current": "4A",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Realtime MCU Power",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "realtime_mcu",
+    "current": "1A",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "LiDAR Power",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "lidar_module",
+    "current": "500mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Microphone Array Power",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "microphone_array",
+    "current": "100mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Left Tactile Sensor VCC",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "tactile_sensor_left_hand",
+    "current": "50mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Right Tactile Sensor VCC",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "tactile_sensor_right_hand",
+    "current": "50mA",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Display Power",
+    "source": "dcdc_converter_12v_to_5v_low_current",
+    "target": "touchscreen_display",
+    "current": "1A",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Left Shoulder Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_shoulder_left",
+    "current": "1A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Left Elbow Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_elbow_left",
+    "current": "1A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Left Wrist Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_wrist_left",
+    "current": "500mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Right Shoulder Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_shoulder_right",
+    "current": "1A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Right Elbow Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_elbow_right",
+    "current": "1A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Right Wrist Servo Power",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "high_torque_servo_motor_wrist_right",
+    "current": "500mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Left Eye Stepper Driver VM",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "stepper_driver_left_eye",
+    "current": "500mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Right Eye Stepper Driver VM",
+    "source": "dcdc_converter_24v_to_12v",
+    "target": "stepper_driver_right_eye",
+    "current": "500mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Left Eye Motor Power",
+    "source": "stepper_driver_left_eye",
+    "target": "micro_stepper_motor_left_eye",
+    "current": "300mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "Right Eye Motor Power",
+    "source": "stepper_driver_right_eye",
+    "target": "micro_stepper_motor_right_eye",
+    "current": "300mA",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "FL Wheel Motor Power",
+    "source": "motor_driver_module",
+    "target": "wheel_motor_front_left",
+    "current": "2A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "FR Wheel Motor Power",
+    "source": "motor_driver_module",
+    "target": "wheel_motor_front_right",
+    "current": "2A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "RL Wheel Motor Power",
+    "source": "motor_driver_module",
+    "target": "wheel_motor_rear_left",
+    "current": "2A",
+    "voltage": "12V"
+  },
+  {
+    "type": "power",
+    "label": "RR Wheel Motor Power",
+    "source": "motor_driver_module",
+    "target": "wheel_motor_rear_right",
+    "current": "2A",
+    "voltage": "12V"
+  },
+  {
+    "type": "data",
+    "label": "SBC to MCU Cmd/Status",
+    "source": "main_sbc",
+    "target": "realtime_mcu",
+    "protocol": "uart",
+    "sourcePin": "UART",
+    "targetPin": "UART"
+  },
+  {
+    "type": "data",
+    "label": "Front Camera Data",
+    "source": "main_sbc",
+    "target": "front_rgbd_camera",
+    "protocol": "usb",
+    "sourcePin": "USB 3.2",
+    "targetPin": "USB 3.0"
+  },
+  {
+    "type": "data",
+    "label": "Arm Camera Data",
+    "source": "main_sbc",
+    "target": "arm_rgbd_camera",
+    "protocol": "usb",
+    "sourcePin": "USB 3.2",
+    "targetPin": "USB 3.0"
+  },
+  {
+    "type": "data",
+    "label": "Mic Array Audio",
+    "source": "main_sbc",
+    "target": "microphone_array",
+    "protocol": "i2s",
+    "sourcePin": "I2S",
+    "targetPin": "I2S"
+  },
+  {
+    "type": "data",
+    "label": "Mic Array Control",
+    "source": "main_sbc",
+    "target": "microphone_array",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "GPIO"
+  },
+  {
+    "type": "data",
+    "label": "Display Video",
+    "source": "main_sbc",
+    "target": "touchscreen_display",
+    "protocol": "hdmi",
+    "sourcePin": "DisplayPort",
+    "targetPin": "HDMI"
+  },
+  {
+    "type": "data",
+    "label": "Display Touch",
+    "source": "main_sbc",
+    "target": "touchscreen_display",
+    "protocol": "usb",
+    "sourcePin": "USB 3.2",
+    "targetPin": "USB (Touch)"
+  },
+  {
+    "type": "data",
+    "label": "LiDAR Data",
+    "source": "realtime_mcu",
+    "target": "lidar_module",
+    "protocol": "uart",
+    "sourcePin": "UART",
+    "targetPin": "UART"
+  },
+  {
+    "type": "data",
+    "label": "MCU to Motor Driver",
+    "source": "realtime_mcu",
+    "target": "motor_driver_module",
+    "protocol": "uart",
+    "sourcePin": "UART",
+    "targetPin": "UART"
+  },
+  {
+    "type": "data",
+    "label": "Motor Driver Enable",
+    "source": "realtime_mcu",
+    "target": "motor_driver_module",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "GPIO"
+  },
+  {
+    "type": "data",
+    "label": "FL Wheel Encoder A",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_front_left",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder A"
+  },
+  {
+    "type": "data",
+    "label": "FL Wheel Encoder B",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_front_left",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder B"
+  },
+  {
+    "type": "data",
+    "label": "FR Wheel Encoder A",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_front_right",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder A"
+  },
+  {
+    "type": "data",
+    "label": "FR Wheel Encoder B",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_front_right",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder B"
+  },
+  {
+    "type": "data",
+    "label": "RL Wheel Encoder A",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_rear_left",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder A"
+  },
+  {
+    "type": "data",
+    "label": "RL Wheel Encoder B",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_rear_left",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder B"
+  },
+  {
+    "type": "data",
+    "label": "RR Wheel Encoder A",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_rear_right",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder A"
+  },
+  {
+    "type": "data",
+    "label": "RR Wheel Encoder B",
+    "source": "realtime_mcu",
+    "target": "wheel_motor_rear_right",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "Encoder B"
+  },
+  {
+    "type": "data",
+    "label": "Left Shoulder Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_shoulder_left",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Left Elbow Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_elbow_left",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Left Wrist Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_wrist_left",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Right Shoulder Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_shoulder_right",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Right Elbow Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_elbow_right",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Right Wrist Servo Control",
+    "source": "realtime_mcu",
+    "target": "high_torque_servo_motor_wrist_right",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "Data"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye DIR",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "DIR"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye STEP",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "STEP"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye EN",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "EN"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye SDI",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "spi",
+    "sourcePin": "SPI",
+    "targetPin": "SDI"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye SDO",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "spi",
+    "sourcePin": "SPI",
+    "targetPin": "SDO"
+  },
+  {
+    "type": "data",
+    "label": "Left Eye CS",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_left_eye",
+    "protocol": "spi",
+    "sourcePin": "GPIO",
+    "targetPin": "CS"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye DIR",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "DIR"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye STEP",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "pwm",
+    "sourcePin": "PWM",
+    "targetPin": "STEP"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye EN",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "gpio",
+    "sourcePin": "GPIO",
+    "targetPin": "EN"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye SDI",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "spi",
+    "sourcePin": "SPI",
+    "targetPin": "SDI"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye SDO",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "spi",
+    "sourcePin": "SPI",
+    "targetPin": "SDO"
+  },
+  {
+    "type": "data",
+    "label": "Right Eye CS",
+    "source": "realtime_mcu",
+    "target": "stepper_driver_right_eye",
+    "protocol": "spi",
+    "sourcePin": "GPIO",
+    "targetPin": "CS"
+  },
+  {
+    "type": "data",
+    "label": "Left Hand Tactile Sensor",
+    "source": "realtime_mcu",
+    "target": "tactile_sensor_left_hand",
+    "protocol": "analog",
+    "sourcePin": "ADC",
+    "targetPin": "Analog Output"
+  },
+  {
+    "type": "data",
+    "label": "Right Hand Tactile Sensor",
+    "source": "realtime_mcu",
+    "target": "tactile_sensor_right_hand",
+    "protocol": "analog",
+    "sourcePin": "ADC",
+    "targetPin": "Analog Output"
+  },
+  {
+    "type": "power",
+    "label": "Front Camera Power via USB",
+    "source": "front_rgbd_camera",
+    "target": "main_sbc",
+    "current": "1A",
+    "voltage": "5V"
+  },
+  {
+    "type": "power",
+    "label": "Arm Camera Power via USB",
+    "source": "arm_rgbd_camera",
+    "target": "main_sbc",
+    "current": "1A",
+    "voltage": "5V"
+  }
+]

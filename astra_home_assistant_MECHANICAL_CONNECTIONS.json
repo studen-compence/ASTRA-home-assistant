@@ -1,0 +1,452 @@
+[
+  {
+    "label": "M4 bolts",
+    "source": "robot_base_plate",
+    "target": "main_chassis_lower_frame"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_lower_frame",
+    "target": "chassis_vertical_support_beams"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "chassis_vertical_support_beams",
+    "target": "main_chassis_upper_frame"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_lower_frame",
+    "target": "lower_body_enclosure_panels"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_upper_frame",
+    "target": "mid_body_enclosure_panels"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_upper_frame",
+    "target": "upper_body_enclosure_panels"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "upper_body_enclosure_panels",
+    "target": "head_enclosure_front"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "upper_body_enclosure_panels",
+    "target": "head_enclosure_rear"
+  },
+  {
+    "label": "M3 screws",
+    "source": "head_enclosure_front",
+    "target": "head_enclosure_rear"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "robot_base_plate",
+    "target": "wheel_motor_front_left_mount"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "robot_base_plate",
+    "target": "wheel_motor_front_right_mount"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "robot_base_plate",
+    "target": "wheel_motor_rear_left_mount"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "robot_base_plate",
+    "target": "wheel_motor_rear_right_mount"
+  },
+  {
+    "label": "M3 bolts and shaft coupling",
+    "source": "wheel_motor_front_left_mount",
+    "target": "omni_wheel_front_left"
+  },
+  {
+    "label": "M3 bolts and shaft coupling",
+    "source": "wheel_motor_front_right_mount",
+    "target": "omni_wheel_front_right"
+  },
+  {
+    "label": "M3 bolts and shaft coupling",
+    "source": "wheel_motor_rear_left_mount",
+    "target": "omni_wheel_rear_left"
+  },
+  {
+    "label": "M3 bolts and shaft coupling",
+    "source": "wheel_motor_rear_right_mount",
+    "target": "omni_wheel_rear_right"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "main_chassis_upper_frame",
+    "target": "arm_shoulder_left_joint"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "main_chassis_upper_frame",
+    "target": "arm_shoulder_right_joint"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "arm_shoulder_left_joint",
+    "target": "left_arm_segment_upper"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "arm_shoulder_right_joint",
+    "target": "right_arm_segment_upper"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "left_arm_segment_upper",
+    "target": "arm_elbow_left_joint"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "right_arm_segment_upper",
+    "target": "arm_elbow_right_joint"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "arm_elbow_left_joint",
+    "target": "left_arm_segment_lower"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "arm_elbow_right_joint",
+    "target": "right_arm_segment_lower"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "left_arm_segment_lower",
+    "target": "arm_wrist_left_joint"
+  },
+  {
+    "label": "Integrated mounting",
+    "source": "right_arm_segment_lower",
+    "target": "arm_wrist_right_joint"
+  },
+  {
+    "label": "Quick-release mechanism",
+    "source": "arm_wrist_left_joint",
+    "target": "left_precision_hand_assembly"
+  },
+  {
+    "label": "Quick-release mechanism",
+    "source": "arm_wrist_right_joint",
+    "target": "right_precision_hand_assembly"
+  },
+  {
+    "label": "Snap-fit",
+    "source": "mid_body_enclosure_panels",
+    "target": "chest_touchscreen_protective_cover"
+  },
+  {
+    "label": "Snap-fit",
+    "source": "head_enclosure_front",
+    "target": "front_panel_led_diffuser"
+  },
+  {
+    "label": "M3 bolts with standoffs",
+    "source": "main_chassis_lower_frame",
+    "target": "sbc_mounting_tray"
+  },
+  {
+    "label": "M3 bolts with standoffs",
+    "source": "main_chassis_lower_frame",
+    "target": "mcu_mounting_plate"
+  },
+  {
+    "label": "M2 screws",
+    "source": "head_enclosure_front",
+    "target": "lidar_module_housing"
+  },
+  {
+    "label": "M2 screws",
+    "source": "head_enclosure_front",
+    "target": "front_rgbd_camera_mount"
+  },
+  {
+    "label": "M2 screws",
+    "source": "left_arm_segment_upper",
+    "target": "arm_rgbd_camera_mount_left"
+  },
+  {
+    "label": "Snap-fit",
+    "source": "head_enclosure_front",
+    "target": "microphone_array_bezel"
+  },
+  {
+    "label": "Integrated design",
+    "source": "left_precision_hand_assembly",
+    "target": "tactile_sensor_left_hand_integration"
+  },
+  {
+    "label": "Integrated design",
+    "source": "right_precision_hand_assembly",
+    "target": "tactile_sensor_right_hand_integration"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_shoulder_left_joint",
+    "target": "high_torque_servo_motor_shoulder_left_mount"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_elbow_left_joint",
+    "target": "high_torque_servo_motor_elbow_left_mount"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_wrist_left_joint",
+    "target": "high_torque_servo_motor_wrist_left_mount"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_shoulder_right_joint",
+    "target": "high_torque_servo_motor_shoulder_right_mount"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_elbow_right_joint",
+    "target": "high_torque_servo_motor_elbow_right_mount"
+  },
+  {
+    "label": "M3 screws",
+    "source": "arm_wrist_right_joint",
+    "target": "high_torque_servo_motor_wrist_right_mount"
+  },
+  {
+    "label": "M2 screws",
+    "source": "head_enclosure_front",
+    "target": "micro_stepper_motor_left_eye_mount"
+  },
+  {
+    "label": "M2 screws",
+    "source": "head_enclosure_front",
+    "target": "micro_stepper_motor_right_eye_mount"
+  },
+  {
+    "label": "M2 screws with standoffs",
+    "source": "main_chassis_upper_frame",
+    "target": "stepper_driver_left_eye_mount"
+  },
+  {
+    "label": "M2 screws with standoffs",
+    "source": "main_chassis_upper_frame",
+    "target": "stepper_driver_right_eye_mount"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_lower_frame",
+    "target": "battery_pack_enclosure"
+  },
+  {
+    "label": "M2 screws",
+    "source": "battery_pack_enclosure",
+    "target": "bms_mounting_bracket"
+  },
+  {
+    "label": "M3 screws",
+    "source": "robot_base_plate",
+    "target": "wireless_charging_receiver_mount"
+  },
+  {
+    "label": "M2 screws with standoffs",
+    "source": "main_chassis_lower_frame",
+    "target": "dcdc_converter_mount_24v_to_12v"
+  },
+  {
+    "label": "M2 screws with standoffs",
+    "source": "main_chassis_lower_frame",
+    "target": "dcdc_converter_mount_12v_to_5v_high_current"
+  },
+  {
+    "label": "M2 screws with standoffs",
+    "source": "main_chassis_lower_frame",
+    "target": "dcdc_converter_mount_12v_to_5v_low_current"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "main_chassis_lower_frame",
+    "target": "motor_driver_module_enclosure"
+  },
+  {
+    "label": "Snap-fit",
+    "source": "mid_body_enclosure_panels",
+    "target": "touchscreen_display_bezel"
+  },
+  {
+    "label": "Adhesive / M2 screws",
+    "source": "main_chassis_lower_frame",
+    "target": "cable_management_clip_set"
+  },
+  {
+    "label": "Adhesive / M2 screws",
+    "source": "main_chassis_upper_frame",
+    "target": "cable_management_clip_set"
+  },
+  {
+    "label": "Adhesive / M2 screws",
+    "source": "chassis_vertical_support_beams",
+    "target": "cable_management_clip_set"
+  },
+  {
+    "label": "mount",
+    "source": "wheel_motor_front_left_mount",
+    "target": "wheel_motor_front_left"
+  },
+  {
+    "label": "mount",
+    "source": "wheel_motor_front_right_mount",
+    "target": "wheel_motor_front_right"
+  },
+  {
+    "label": "mount",
+    "source": "wheel_motor_rear_left_mount",
+    "target": "wheel_motor_rear_left"
+  },
+  {
+    "label": "mount",
+    "source": "wheel_motor_rear_right_mount",
+    "target": "wheel_motor_rear_right"
+  },
+  {
+    "label": "mount",
+    "source": "sbc_mounting_tray",
+    "target": "main_sbc"
+  },
+  {
+    "label": "mount",
+    "source": "mcu_mounting_plate",
+    "target": "realtime_mcu"
+  },
+  {
+    "label": "mount",
+    "source": "lidar_module_housing",
+    "target": "lidar_module"
+  },
+  {
+    "label": "mount",
+    "source": "front_rgbd_camera_mount",
+    "target": "front_rgbd_camera"
+  },
+  {
+    "label": "mount",
+    "source": "arm_rgbd_camera_mount_left",
+    "target": "arm_rgbd_camera"
+  },
+  {
+    "label": "mount",
+    "source": "microphone_array_bezel",
+    "target": "microphone_array"
+  },
+  {
+    "label": "mount",
+    "source": "tactile_sensor_left_hand_integration",
+    "target": "tactile_sensor_left_hand"
+  },
+  {
+    "label": "mount",
+    "source": "tactile_sensor_right_hand_integration",
+    "target": "tactile_sensor_right_hand"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_shoulder_left_mount",
+    "target": "high_torque_servo_motor_shoulder_left"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_elbow_left_mount",
+    "target": "high_torque_servo_motor_elbow_left"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_wrist_left_mount",
+    "target": "high_torque_servo_motor_wrist_left"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_shoulder_right_mount",
+    "target": "high_torque_servo_motor_shoulder_right"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_elbow_right_mount",
+    "target": "high_torque_servo_motor_elbow_right"
+  },
+  {
+    "label": "mount",
+    "source": "high_torque_servo_motor_wrist_right_mount",
+    "target": "high_torque_servo_motor_wrist_right"
+  },
+  {
+    "label": "mount",
+    "source": "micro_stepper_motor_left_eye_mount",
+    "target": "micro_stepper_motor_left_eye"
+  },
+  {
+    "label": "mount",
+    "source": "micro_stepper_motor_right_eye_mount",
+    "target": "micro_stepper_motor_right_eye"
+  },
+  {
+    "label": "mount",
+    "source": "stepper_driver_left_eye_mount",
+    "target": "stepper_driver_left_eye"
+  },
+  {
+    "label": "mount",
+    "source": "stepper_driver_right_eye_mount",
+    "target": "stepper_driver_right_eye"
+  },
+  {
+    "label": "mount",
+    "source": "battery_pack_enclosure",
+    "target": "li_ion_battery_pack"
+  },
+  {
+    "label": "mount",
+    "source": "bms_mounting_bracket",
+    "target": "battery_management_system"
+  },
+  {
+    "label": "mount",
+    "source": "wireless_charging_receiver_mount",
+    "target": "wireless_charging_receiver"
+  },
+  {
+    "label": "mount",
+    "source": "dcdc_converter_mount_24v_to_12v",
+    "target": "dcdc_converter_24v_to_12v"
+  },
+  {
+    "label": "mount",
+    "source": "dcdc_converter_mount_12v_to_5v_high_current",
+    "target": "dcdc_converter_12v_to_5v_high_current"
+  },
+  {
+    "label": "mount",
+    "source": "dcdc_converter_mount_12v_to_5v_low_current",
+    "target": "dcdc_converter_12v_to_5v_low_current"
+  },
+  {
+    "label": "mount",
+    "source": "motor_driver_module_enclosure",
+    "target": "motor_driver_module"
+  },
+  {
+    "label": "mount",
+    "source": "touchscreen_display_bezel",
+    "target": "touchscreen_display"
+  }
+]
